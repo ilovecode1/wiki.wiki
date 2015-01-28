@@ -1,0 +1,1 @@
+All projects are open source and maintained by [Cosmic Open Source Projects](https://github.com/ilovecode1).
