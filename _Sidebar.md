@@ -1,0 +1,1 @@
+Search with [Cosmic Search](http://cosmicsearch.org)!
