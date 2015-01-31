@@ -4,4 +4,4 @@ Offical Site:
 
 Version Info:
 
-Latest Version was v0.1.5.5
+Latest Version was v0.2
