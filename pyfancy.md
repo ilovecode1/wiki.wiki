@@ -4,7 +4,7 @@ Official Site:
 
 Version Info:
 
-Latest Version is v0.4
+Latest Version is v0.5
 
 Projects That use pyfancy (Add your own!):
 
